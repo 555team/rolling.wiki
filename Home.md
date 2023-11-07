@@ -1,7 +1,9 @@
 
-![5팀 gitwiki 썸네일](https://github.com/codeit-1st-team5/rolling/assets/69644470/265e2a13-9bba-460b-a971-2636925a51ba)
+![5팀 gitwiki 썸네일](https://github.com/codeit-1st-team5/rolling/assets/69644470/0326b2a0-4617-4ed4-8adc-4c064ced0853)
 
 ## 👋 안녕하세요, 5팀 위키입니다 :blush:
+
+
 누구나 손쉽게 롤링 페이퍼를 만들 수 있는 플랫폼입니다.  
 ## 👨‍🍳 팀 소개
 |김진우|이슬|강현지|홍재원|이태희|
