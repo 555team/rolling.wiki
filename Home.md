@@ -1,5 +1,5 @@
 
-![5팀 gitwiki 썸네일](https://github.com/codeit-1st-team5/rolling/assets/69644470/502be230-d8c9-4c72-b337-89264ae74c5f){: width="100%" height="260px"}
+![5팀 gitwiki 썸네일](https://github.com/codeit-1st-team5/rolling/assets/69644470/502be230-d8c9-4c72-b337-89264ae74c5f)
 ## 👋 안녕하세요, 5팀 위키입니다 :blush:
 누구나 손쉽게 롤링 페이퍼를 만들 수 있는 플랫폼입니다.  
 ## 👨‍🍳 팀 소개
