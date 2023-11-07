@@ -1,3 +1,7 @@
+
+![5팀 gitwiki 썸네일](https://github.com/codeit-1st-team5/rolling/assets/69644470/502be230-d8c9-4c72-b337-89264ae74c5f)
+
+
 # 📅회의록
 일 | 월 | 화 | 수 | 목 | 금 | 토
 -- | -- | -- | -- | -- | -- | --
