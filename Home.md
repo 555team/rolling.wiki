@@ -2,5 +2,5 @@
 일 | 월 | 화 | 수 | 목 | 금 | 토
 -- | -- | -- | -- | -- | -- | --
    |    |    |    |    | [3](https://github.com/codeit-1st-team5/rolling/wiki/20231103-%ED%9A%8C%EC%9D%98%EB%A1%9D)  | [4](https://github.com/codeit-1st-team5/rolling/wiki/20231104-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 
-5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+5 | 6 | [7](https://github.com/codeit-1st-team5/rolling/wiki/20231107-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 8 | 9 | 10 | 11 | 12 |
 13 | 14 | 15 | 16 | 17 | 18 | 19
